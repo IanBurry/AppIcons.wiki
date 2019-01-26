@@ -5,4 +5,5 @@ AppIcons is a simple Mac OS project that takes a source image (PNG/JPG) and crea
 ***
 
 ### Change log:
-**0.1.1:** _Fixed subpixel icon size bug. IOS projects have icons with fractional sizes. This is now handled_
+**0.1.1:** _Fixed subpixel icon size bug. IOS projects have icons with fractional sizes. This is now handled_  
+**0.1.2:** _Added basic cropping for non-square images_
